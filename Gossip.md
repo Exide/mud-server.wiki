@@ -1,7 +1,7 @@
 Input:
-
+_accepts shortened format down to ```gos```_
 ```
-]:gos hello
+:gossip hello
 ```
 
 Output:
